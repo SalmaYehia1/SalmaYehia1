@@ -37,7 +37,7 @@ Arabic translation.
 ### Publications
 
 **Rosetta at AlexandriaX-2026: LoRA-Adapted NileChat for Context-Aware Dialectal Arabic Dialogue Translation**<br/>
-Nada Esmaeil, Fathima Rena, Sibi Subhash, Osama Elgendy, Mina Fady Gergis Fahmy Naguib, **Salma Yehia Ali Ahmed Omar**, Muhammad Arif<br/>
+Nada Esmaeil, Fathima Rena, Sibi Subhash, Osama Elgendy, Mina Fady Gergis Fahmy Naguib, Salma Yehia Ali Ahmed Omar, Muhammad Arif<br/>
 *Proceedings of the Fourth Arabic Natural Language Processing Conference (ArabicNLP 2026): Shared Tasks*, pp. 793–799, Budapest, Hungary.
 [Paper](https://aclanthology.org/2026.arabicnlp-sharedtasks.99/) · [DOI](https://doi.org/10.18653/2026.arabicnlp-sharedtasks.99)
 
