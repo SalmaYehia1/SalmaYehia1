@@ -2,32 +2,46 @@
 
 <p align="center">
   <strong>Final-year Computer and Communications Engineering student · Alexandria University</strong><br/>
-  Backend &amp; Software Engineering · NLP &amp; RAG · Data Engineering · Research
+  Software Engineer · Backend, Data, AI and NLP
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/salma-yehia-ali/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:es-salma.yehia2027@alexu.edu.eg"><img src="https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email"/></a>
   <a href="https://leetcode.com/u/salmayehia1/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-  <a href="https://drive.google.com/file/d/1aNfxnCqbg4ZQNSRzfO4rlmVQjxpvqTUG/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-555555?style=flat-square&logo=googledrive&logoColor=white" alt="Resume"/></a>
+  <a href="https://scholar.google.com/citations?user=sx6ZaqoAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
+  <a href="https://aclanthology.org/2026.arabicnlp-sharedtasks.99/"><img src="https://img.shields.io/badge/ACL_Anthology-ED1C24?style=flat-square" alt="ACL Anthology paper"/></a>
+  <a href="Salma_Yehia_CV.pdf"><img src="https://img.shields.io/badge/CV-555555?style=flat-square&logo=readdotcv&logoColor=white" alt="CV"/></a>
 </p>
 
 ---
 
 ### About me
 
-Final-year Computer and Communications Engineering student at Alexandria University,
-working where **software engineering** meets **language technology**.
+Final-year Computer and Communications Engineering student at Alexandria University with
+industry experience in backend development and applied AI.
 
-I build backend systems end to end: REST APIs with Node.js, Spring Boot and FastAPI,
-well-designed relational databases, and data-intensive pipelines with Kafka, Spark and NiFi.
-My main research interest is **NLP**, especially **retrieval-augmented generation (RAG)**:
+I build backend systems end to end: REST and gRPC services, well-designed relational
+databases, and data-intensive pipelines with Kafka, Spark and NiFi. My main research
+interest is **NLP**, especially **retrieval-augmented generation (RAG)** and Arabic dialects:
 grounding language models in real sources so that their answers are accurate, cited and
-reliable across languages.
+reliable across languages. I am a co-author of an **ArabicNLP 2026** paper on dialectal
+Arabic translation.
 
-- 🔭 **Focus:** backend &amp; software engineering · NLP &amp; RAG · data engineering
-- 🔬 **Research interests:** grounded generation, multilingual retrieval, evaluating LLM answers
-- 📫 **Open to:** internships, research collaborations and software engineering roles
+**Focus:** backend and software engineering · NLP and RAG · data engineering<br/>
+**Research interests:** grounded generation, multilingual retrieval, dialectal Arabic, evaluating LLM answers<br/>
+**Open to:** internships, research collaborations and software engineering roles
+
+---
+
+### Publications
+
+**Rosetta at AlexandriaX-2026: LoRA-Adapted NileChat for Context-Aware Dialectal Arabic Dialogue Translation**<br/>
+Nada Esmaeil, Fathima Rena, Sibi Subhash, Osama Elgendy, Mina Fady Gergis Fahmy Naguib, **Salma Yehia Ali Ahmed Omar**, Muhammad Arif<br/>
+*Proceedings of the Fourth Arabic Natural Language Processing Conference (ArabicNLP 2026): Shared Tasks*, pp. 793–799, Budapest, Hungary.
+[Paper](https://aclanthology.org/2026.arabicnlp-sharedtasks.99/) · [DOI](https://doi.org/10.18653/2026.arabicnlp-sharedtasks.99)
+
+- LoRA fine-tuned NileChat-3B to translate English dialogue into 13 Arabic dialects; ranked **4th** (constrained, 26.10 spBLEU) and **5th** (unconstrained, 25.09 spBLEU).
 
 ---
 
@@ -36,9 +50,11 @@ reliable across languages.
 **Languages**<br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
 <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
 <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white"/>
 <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white"/>
@@ -53,25 +69,32 @@ reliable across languages.
 <img src="https://img.shields.io/badge/Kibana-005571?style=flat-square&logo=kibana&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
 
 **Backend &amp; web**<br/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/gRPC-244C5A?style=flat-square"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
 <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
 <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black"/>
 
-**AI, ML &amp; computer vision**<br/>
+**AI, NLP &amp; computer vision**<br/>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/LoRA_fine--tuning-6E40C9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square"/>
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
 <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
-<img src="https://img.shields.io/badge/LLMs-6E40C9?style=flat-square"/>
+<img src="https://img.shields.io/badge/RAG_%26_embeddings-6E40C9?style=flat-square"/>
 
 **DevOps &amp; tools**<br/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
