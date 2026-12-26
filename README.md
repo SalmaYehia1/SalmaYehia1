@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Final-year Computer and Communications Engineering student · Alexandria University</strong><br/>
-  Data Engineering · AI &amp; Computer Vision · Backend Development
+  Backend &amp; Software Engineering · NLP &amp; RAG · Data Engineering · Research
 </p>
 
 <p align="center">
@@ -16,10 +16,19 @@
 
 ### About me
 
-I like building systems that move and make sense of data: streaming pipelines with Kafka,
-ETL flows with NiFi and Spark, and full-stack apps on top of relational databases.
-I'm also into AI and computer vision, from classic search and reinforcement learning to
-neural networks, 3D reconstruction and local LLM apps.
+I'm a final-year Computer and Communications Engineering student at Alexandria University.
+I enjoy building reliable software end to end. On the backend that means REST APIs with
+Node.js, Spring Boot and FastAPI, clean database design, and distributed systems such as
+Kafka streaming pipelines and Spark / NiFi ETL flows.
+
+I'm especially interested in **NLP** and **retrieval-augmented generation (RAG)**: helping
+language models answer from real sources, in more than one language. I like reading papers,
+running careful experiments and measuring results, and I want to keep growing in **research**
+alongside software engineering.
+
+- 🔭 Interests: backend &amp; software engineering · NLP &amp; RAG · data engineering · applied AI research
+- 🌱 Currently learning: retrieval, embeddings and evaluating LLM answers
+- 📫 Open to internships, research collaborations and software engineering roles
 
 ---
 
