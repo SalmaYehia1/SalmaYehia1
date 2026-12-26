@@ -1,7 +1,7 @@
 <h1 align="center">Salma Yehia</h1>
 
 <p align="center">
-  <strong>Computer and Communications Engineering student · Alexandria University</strong><br/>
+  <strong>Final-year Computer and Communications Engineering student · Alexandria University</strong><br/>
   Data Engineering · AI &amp; Computer Vision · Backend Development
 </p>
 
