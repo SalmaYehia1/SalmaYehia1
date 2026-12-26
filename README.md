@@ -105,12 +105,3 @@ alongside software engineering.
 - OS course: [CPU schedulers](https://github.com/SalmaYehia1/OS-Assignment-6-CPU-Schedulers) (8 algorithms, C++), [multithreading with Pthreads](https://github.com/SalmaYehia1/OS-Assignment-3-Threads) (C), [backup and restore](https://github.com/SalmaYehia1/OS-Assignment-1-Backup-and-Restore) (Bash, rsync, cron)
 
 </details>
-
----
-
-### GitHub stats
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=SalmaYehia1&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SalmaYehia1&layout=compact&hide_border=true&langs_count=8" alt="Top languages"/>
-</p>
