@@ -11,7 +11,7 @@
   <a href="https://leetcode.com/u/salmayehia1/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
   <a href="https://scholar.google.com/citations?user=sx6ZaqoAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
   <a href="https://aclanthology.org/2026.arabicnlp-sharedtasks.99/"><img src="https://img.shields.io/badge/ACL_Anthology-ED1C24?style=flat-square" alt="ACL Anthology paper"/></a>
-  <a href="Salma_Yehia_CV.pdf"><img src="https://img.shields.io/badge/CV-555555?style=flat-square&logo=readdotcv&logoColor=white" alt="CV"/></a>
+  <a href="https://github.com/SalmaYehia1/SalmaYehia1/raw/main/Salma_Yehia_CV.pdf"><img src="https://img.shields.io/badge/CV-555555?style=flat-square&logo=readdotcv&logoColor=white" alt="CV"/></a>
 </p>
 
 ---
