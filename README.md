@@ -70,6 +70,7 @@ Nada Esmaeil, Fathima Rena, Sibi Subhash, Osama Elgendy, Mina Fady Gergis Fahmy 
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
 
 **Backend &amp; web**<br/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
@@ -77,6 +78,8 @@ Nada Esmaeil, Fathima Rena, Sibi Subhash, Osama Elgendy, Mina Fady Gergis Fahmy 
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
 <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
 <img src="https://img.shields.io/badge/gRPC-244C5A?style=flat-square"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
@@ -109,16 +112,19 @@ Nada Esmaeil, Fathima Rena, Sibi Subhash, Osama Elgendy, Mina Fady Gergis Fahmy 
 
 | Project | What it does | Tech |
 |---|---|---|
+| [**Ask My Data – AI Job Tracker**](https://github.com/SalmaYehia1/ask-my-data-job-tracker) | Turns raw job postings into structured data with an LLM and matches saved jobs to your background or resume PDF with vector search; falls back to a second LLM provider when the first fails. | C#, ASP.NET Core, PostgreSQL, Qdrant, Gemini, React, Docker |
 | [**Weather Stations Monitoring**](https://github.com/SalmaYehia1/Weather-Stations-Monitoring) | Distributed IoT streaming pipeline: 10 simulated stations + a live Open-Meteo adapter feed Kafka; a custom BitCask store serves the latest state, Parquet archives history, Kibana shows dashboards. | Java, Kafka Streams, Parquet, Elasticsearch, Docker, Kubernetes |
 | [**OLAP ETL Pipeline**](https://github.com/SalmaYehia1/DDIA-OLAP-ETL-Pipeline) | Moves the TPC-H dataset from a normalized database into a Parquet star schema. Analytical queries went from **21.1 s** (PostgreSQL) to **2.3 s** (Spark). | Apache NiFi, Spark, Scala, Parquet, SQL |
+| [**Employee Leave Management**](https://github.com/SalmaYehia1/employee-leave-management-dotnet) | Layered MVC app for employees, vacation balances and leave requests: working-day counting, rules per leave type (Strategy pattern), optimistic concurrency and live updates in every browser. | C#, ASP.NET Core MVC, EF Core, SQL Server, SignalR |
+| [**Employee Leave Tracker**](https://github.com/SalmaYehia1/employee-leave-tracker) | REST API for leave requests across multiple companies: eligibility rules, balance checks and working days that respect each company's weekends and holidays. | Java 21, Spring Boot, Spring Data JPA, MySQL |
 | [**Online Book Store**](https://github.com/SalmaYehia1/Book-Store-Project) | Full-stack bookstore: search and cart for customers; admin dashboard with sales reports and publisher restock orders. | React, Node.js, Express, MySQL, JWT |
-| [**Dockerized 3-tier App**](https://github.com/SalmaYehia1/OS-Assignment-5-Dockerized-Node-React-MySQL) | Multi-container web app (React + Node.js + MySQL) with automatic database setup, a Docker network and volumes. | Docker, Node.js, React, MySQL |
 | [**Computer Vision**](https://github.com/SalmaYehia1/computer-vision-assignments) | Image processing, stereo matching, triangulation and 3D reconstruction from stereo images. | Python, OpenCV, NumPy, SciPy |
-| [**Connect Hub**](https://github.com/SalmaYehia1/Connect-Hub-Project) | Social-network desktop app with posts, stories, friend requests and groups, fully documented with UML class, use-case and sequence diagrams. | Java, OOP, UML |
 
 <details>
 <summary><b>More projects</b></summary>
 
+- [Dockerized 3-tier app](https://github.com/SalmaYehia1/OS-Assignment-5-Dockerized-Node-React-MySQL): React + Node.js + MySQL in separate containers with a Docker network and volumes
+- [Connect Hub](https://github.com/SalmaYehia1/Connect-Hub-Project): Java social-network desktop app with posts, stories, friend requests and full UML documentation
 - [Heart Disease Prediction](https://github.com/SalmaYehia1/Heart-Disease-Prediction): PyTorch neural network with a scikit-learn preprocessing pipeline (~83.6% test accuracy)
 - [Text Summarizer](https://github.com/SalmaYehia1/Text-Summarizer): private, local LLM summarization with FastAPI, Streamlit and Ollama
 - [Spring Boot Microservices](https://github.com/SalmaYehia1/DDIA-Microservices): service discovery with Eureka and a circuit breaker with Hystrix
