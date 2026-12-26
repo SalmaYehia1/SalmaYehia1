@@ -16,19 +16,18 @@
 
 ### About me
 
-I'm a final-year Computer and Communications Engineering student at Alexandria University.
-I enjoy building reliable software end to end. On the backend that means REST APIs with
-Node.js, Spring Boot and FastAPI, clean database design, and distributed systems such as
-Kafka streaming pipelines and Spark / NiFi ETL flows.
+Final-year Computer and Communications Engineering student at Alexandria University,
+working where **software engineering** meets **language technology**.
 
-I'm especially interested in **NLP** and **retrieval-augmented generation (RAG)**: helping
-language models answer from real sources, in more than one language. I like reading papers,
-running careful experiments and measuring results, and I want to keep growing in **research**
-alongside software engineering.
+I build backend systems end to end: REST APIs with Node.js, Spring Boot and FastAPI,
+well-designed relational databases, and data-intensive pipelines with Kafka, Spark and NiFi.
+My main research interest is **NLP**, especially **retrieval-augmented generation (RAG)**:
+grounding language models in real sources so that their answers are accurate, cited and
+reliable across languages.
 
-- 🔭 Interests: backend &amp; software engineering · NLP &amp; RAG · data engineering · applied AI research
-- 🌱 Currently learning: retrieval, embeddings and evaluating LLM answers
-- 📫 Open to internships, research collaborations and software engineering roles
+- 🔭 **Focus:** backend &amp; software engineering · NLP &amp; RAG · data engineering
+- 🔬 **Research interests:** grounded generation, multilingual retrieval, evaluating LLM answers
+- 📫 **Open to:** internships, research collaborations and software engineering roles
 
 ---
 
