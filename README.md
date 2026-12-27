@@ -11,7 +11,7 @@
   <a href="https://leetcode.com/u/salmayehia1/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
   <a href="https://scholar.google.com/citations?user=sx6ZaqoAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
   <a href="https://aclanthology.org/2026.arabicnlp-sharedtasks.99/"><img src="https://img.shields.io/badge/ACL_Anthology-ED1C24?style=flat-square" alt="ACL Anthology paper"/></a>
-  <a href="https://github.com/SalmaYehia1/SalmaYehia1/blob/main/Salma_Yehia_CV.pdf"><img src="https://img.shields.io/badge/CV-555555?style=flat-square&logo=readdotcv&logoColor=white" alt="CV"/></a>
+  <a href="https://github.com/SalmaYehia1/SalmaYehia1/blob/main/Salma_Yehia_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-555555?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="CV"/></a>
 </p>
 
 ---
@@ -70,6 +70,7 @@ Nada Esmaeil, Fathima Rena, Sibi Subhash, Osama Elgendy, Mina Fady Gergis Fahmy 
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
 
 **Backend &amp; web**<br/>
@@ -85,6 +86,7 @@ Nada Esmaeil, Fathima Rena, Sibi Subhash, Osama Elgendy, Mina Fady Gergis Fahmy 
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
 <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+<img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
 <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black"/>
 
 **AI, NLP &amp; computer vision**<br/>
@@ -113,6 +115,7 @@ Nada Esmaeil, Fathima Rena, Sibi Subhash, Osama Elgendy, Mina Fady Gergis Fahmy 
 | Project | What it does | Tech |
 |---|---|---|
 | [**Ask My Data – AI Job Tracker**](https://github.com/SalmaYehia1/ask-my-data-job-tracker) | Turns raw job postings into structured data with an LLM and matches saved jobs to your background or resume PDF with vector search; falls back to a second LLM provider when the first fails. | C#, ASP.NET Core, PostgreSQL, Qdrant, Gemini, React, Docker |
+| [**Sync-Space**](https://github.com/John-Nakhla/Sync-Space) | Real-time collaboration rooms (team project): live chat, a shared whiteboard synced with a CRDT so simultaneous edits merge, file sharing, and admin / contributor / member roles; Redis pub/sub lets several backend instances serve one room. | Java 21, Spring Boot, WebSockets (STOMP), React, Yjs, PostgreSQL, MongoDB, Redis |
 | [**Weather Stations Monitoring**](https://github.com/SalmaYehia1/Weather-Stations-Monitoring) | Distributed IoT streaming pipeline: 10 simulated stations + a live Open-Meteo adapter feed Kafka; a custom BitCask store serves the latest state, Parquet archives history, Kibana shows dashboards. | Java, Kafka Streams, Parquet, Elasticsearch, Docker, Kubernetes |
 | [**OLAP ETL Pipeline**](https://github.com/SalmaYehia1/DDIA-OLAP-ETL-Pipeline) | Moves the TPC-H dataset from a normalized database into a Parquet star schema. Analytical queries went from **21.1 s** (PostgreSQL) to **2.3 s** (Spark). | Apache NiFi, Spark, Scala, Parquet, SQL |
 | [**Employee Leave Management**](https://github.com/SalmaYehia1/employee-leave-management-dotnet) | Layered MVC app for employees, vacation balances and leave requests: working-day counting, rules per leave type (Strategy pattern), optimistic concurrency and live updates in every browser. | C#, ASP.NET Core MVC, EF Core, SQL Server, SignalR |
