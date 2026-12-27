@@ -62,9 +62,9 @@ Nada Esmaeil, Fathima Rena, Sibi Subhash, Osama Elgendy, Mina Fady Gergis Fahmy 
 **Data engineering**<br/>
 <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
 <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache_NiFi-728E9B?style=flat-square&logo=apachenifi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache_NiFi-728E9B?style=flat-square"/>
 <img src="https://img.shields.io/badge/Parquet-50ABF1?style=flat-square&logo=apacheparquet&logoColor=white"/>
-<img src="https://img.shields.io/badge/Avro-1A1918?style=flat-square&logo=apacheavro&logoColor=white"/>
+<img src="https://img.shields.io/badge/Avro-1A1918?style=flat-square"/>
 <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white"/>
 <img src="https://img.shields.io/badge/Kibana-005571?style=flat-square&logo=kibana&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
