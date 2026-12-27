@@ -121,6 +121,7 @@ Nada Esmaeil, Fathima Rena, Sibi Subhash, Osama Elgendy, Mina Fady Gergis Fahmy 
 | [**Employee Leave Management**](https://github.com/SalmaYehia1/employee-leave-management-dotnet) | Layered MVC app for employees, vacation balances and leave requests: working-day counting, rules per leave type (Strategy pattern), optimistic concurrency and live updates in every browser. | C#, ASP.NET Core MVC, EF Core, SQL Server, SignalR |
 | [**Employee Leave Tracker**](https://github.com/SalmaYehia1/employee-leave-tracker) | REST API for leave requests across multiple companies: eligibility rules, balance checks and working days that respect each company's weekends and holidays. | Java 21, Spring Boot, Spring Data JPA, MySQL |
 | [**Online Book Store**](https://github.com/SalmaYehia1/Book-Store-Project) | Full-stack bookstore: search and cart for customers; admin dashboard with sales reports and publisher restock orders. | React, Node.js, Express, MySQL, JWT |
+| [**NLP Assignments**](https://github.com/SalmaYehia1/NLP-Assignments) | From N-gram language models and classifiers built from scratch to Word2Vec, HMM-based NER, French→English translation (Transformer and attention LSTM, BLEU 58.7) and LLM post-training with Q-LoRA and DPO. | Python, PyTorch, Hugging Face (Transformers, PEFT, TRL), NumPy |
 | [**Computer Vision**](https://github.com/SalmaYehia1/computer-vision-assignments) | Image processing, stereo matching, triangulation and 3D reconstruction from stereo images. | Python, OpenCV, NumPy, SciPy |
 
 <details>
